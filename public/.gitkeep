@@ -1,0 +1,9 @@
+# Public Assets Folder
+
+Place your resume PDF file here as `resume.pdf` for the download button in the Hero section to work.
+
+Supported files:
+- resume.pdf (recommended)
+
+The file should be placed at: `public/resume.pdf`
+
