@@ -8,8 +8,14 @@ import { Calendar, Users, Target, TrendingUp } from "lucide-react"
 
 export function AgileSection() {
   return (
-    <section id="agile" className="py-20 px-4 bg-background">
-      <div className="max-w-7xl mx-auto">
+    <section id="agile" className="relative py-20 px-4 bg-gradient-to-b from-background via-primary/5 to-background overflow-hidden">
+      {/* Background decoration */}
+      <div className="absolute inset-0 opacity-20">
+        <div className="absolute top-1/4 left-0 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl" />
+        <div className="absolute bottom-1/4 right-0 w-96 h-96 bg-purple-500/20 rounded-full blur-3xl" />
+      </div>
+      
+      <div className="relative max-w-7xl mx-auto z-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -17,8 +23,16 @@ export function AgileSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">Agile & Process</h2>
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+          <motion.h2 
+            className="text-4xl md:text-5xl font-bold mb-4 gradient-text"
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+          >
+            Agile & Process
+          </motion.h2>
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto font-light">
             Active participation in Agile methodologies and sprint lifecycle
           </p>
         </motion.div>
@@ -46,8 +60,9 @@ export function AgileSection() {
                   {/* Timeline dot */}
                   <div className="absolute left-6 top-6 w-4 h-4 bg-primary rounded-full border-4 border-background hidden md:block"></div>
                   
-                  <Card className="hover:shadow-lg transition-shadow duration-300">
-                    <CardHeader>
+                  <Card className="card-hover glass border-primary/10 group relative overflow-hidden">
+                    <div className="absolute inset-0 bg-gradient-to-r from-primary/0 via-primary/5 to-purple-500/0 group-hover:from-primary/10 group-hover:via-primary/10 group-hover:to-purple-500/10 transition-all duration-500" />
+                    <CardHeader className="relative z-10">
                       <div className="flex items-center justify-between flex-wrap gap-2">
                         <CardTitle className="text-xl">{phase.phase}</CardTitle>
                         <Badge variant="outline" className="flex items-center gap-1">
@@ -95,8 +110,9 @@ export function AgileSection() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.3, delay: index * 0.1 }}
               >
-                <Card className="h-full hover:shadow-lg transition-shadow duration-300">
-                  <CardHeader>
+                <Card className="h-full card-hover glass border-primary/10 group relative overflow-hidden">
+                  <div className="absolute inset-0 bg-gradient-to-br from-primary/0 via-purple-500/0 to-pink-500/0 group-hover:from-primary/10 group-hover:via-purple-500/10 group-hover:to-pink-500/10 transition-all duration-500" />
+                  <CardHeader className="relative z-10">
                     <div className="flex items-center justify-between mb-2">
                       <CardTitle className="text-lg">{ceremony.name}</CardTitle>
                       <Badge variant="secondary" className="text-xs">

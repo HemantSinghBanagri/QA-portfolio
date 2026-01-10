@@ -66,8 +66,14 @@ const performanceMetrics = [
 
 export function APITestingSection() {
   return (
-    <section id="api-testing" className="py-20 px-4 bg-gradient-to-br from-background to-primary/5">
-      <div className="max-w-7xl mx-auto">
+    <section id="api-testing" className="relative py-20 px-4 bg-gradient-to-b from-background via-primary/5 to-background overflow-hidden">
+      {/* Background decoration */}
+      <div className="absolute inset-0 opacity-20">
+        <div className="absolute top-0 right-1/4 w-96 h-96 bg-primary/20 rounded-full blur-3xl" />
+        <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-purple-500/20 rounded-full blur-3xl" />
+      </div>
+      
+      <div className="relative max-w-7xl mx-auto z-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -75,8 +81,16 @@ export function APITestingSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">API Testing & Performance</h2>
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+          <motion.h2 
+            className="text-4xl md:text-5xl font-bold mb-4 gradient-text"
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+          >
+            API Testing & Performance
+          </motion.h2>
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto font-light">
             Comprehensive API validation and performance testing using Postman and JMeter
           </p>
         </motion.div>
@@ -96,8 +110,9 @@ export function APITestingSection() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.3, delay: index * 0.1 }}
               >
-                <Card className="h-full hover:shadow-lg transition-shadow duration-300">
-                  <CardHeader>
+                <Card className="h-full card-hover glass border-primary/10 group relative overflow-hidden">
+                  <div className="absolute inset-0 bg-gradient-to-br from-primary/0 via-purple-500/0 to-pink-500/0 group-hover:from-primary/10 group-hover:via-purple-500/10 group-hover:to-pink-500/10 transition-all duration-500" />
+                  <CardHeader className="relative z-10">
                     <div className="flex items-center justify-between mb-2">
                       <CardTitle className="text-lg">{collection.name}</CardTitle>
                       <Badge variant={collection.status === "Validated" ? "success" : "warning"}>

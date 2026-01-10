@@ -42,45 +42,80 @@ export function Navigation() {
       animate={{ y: 0 }}
       transition={{ duration: 0.5 }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-background/95 backdrop-blur-sm shadow-md" : "bg-background/80 backdrop-blur-sm"
+        isScrolled 
+          ? "glass shadow-lg border-b border-primary/10" 
+          : "bg-background/60 backdrop-blur-md border-b border-transparent"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          <Link href="#hero" className="flex items-center gap-2 font-bold text-xl hover:text-primary transition-colors">
-            <span>{profile.name.split(" ")[0]}</span>
-            <span className="hidden sm:inline">- QA Portfolio</span>
-          </Link>
+          <motion.div
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+          >
+            <Link 
+              href="#hero" 
+              className="flex items-center gap-2 font-bold text-xl hover:text-primary transition-all duration-300 group"
+            >
+              <span className="relative">
+                {profile.name.split(" ")[0]}
+                <motion.span
+                  className="absolute -bottom-1 left-0 right-0 h-0.5 bg-primary origin-left"
+                  initial={{ scaleX: 0 }}
+                  whileHover={{ scaleX: 1 }}
+                  transition={{ duration: 0.3 }}
+                />
+              </span>
+              <span className="hidden sm:inline text-muted-foreground group-hover:text-foreground transition-colors">
+                - QA Portfolio
+              </span>
+            </Link>
+          </motion.div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-1">
+          <div className="hidden md:flex items-center gap-1 bg-muted/30 rounded-full p-1 backdrop-blur-sm">
             {navItems.map((item) => {
               const Icon = item.icon
               return (
-                <Button
+                <motion.div
                   key={item.href}
-                  variant="ghost"
-                  size="sm"
-                  onClick={() => handleNavClick(item.href)}
-                  className="flex items-center gap-2"
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
                 >
-                  <Icon className="h-4 w-4" />
-                  {item.label}
-                </Button>
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    onClick={() => handleNavClick(item.href)}
+                    className="flex items-center gap-2 relative group/btn transition-all duration-300 hover:bg-primary/10 rounded-full"
+                  >
+                    <Icon className="h-4 w-4 flex-shrink-0 group-hover/btn:text-primary transition-colors" />
+                    <span className="group-hover/btn:text-primary transition-colors">{item.label}</span>
+                  </Button>
+                </motion.div>
               )
             })}
           </div>
 
           {/* Mobile Menu Button */}
-          <Button
-            variant="ghost"
-            size="icon"
-            className="md:hidden"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            aria-label="Toggle menu"
+          <motion.div
+            whileHover={{ scale: 1.1 }}
+            whileTap={{ scale: 0.9 }}
           >
-            {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </Button>
+            <Button
+              variant="ghost"
+              size="icon"
+              className="md:hidden rounded-full hover:bg-primary/10 transition-all"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              aria-label="Toggle menu"
+            >
+              <motion.div
+                animate={{ rotate: isMobileMenuOpen ? 90 : 0 }}
+                transition={{ duration: 0.3 }}
+              >
+                {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+              </motion.div>
+            </Button>
+          </motion.div>
         </div>
       </div>
 
@@ -92,21 +127,27 @@ export function Navigation() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="md:hidden bg-background border-t"
+            className="md:hidden glass border-t border-primary/10"
           >
             <div className="px-4 py-4 space-y-2">
-              {navItems.map((item) => {
+              {navItems.map((item, index) => {
                 const Icon = item.icon
                 return (
-                  <Button
+                  <motion.div
                     key={item.href}
-                    variant="ghost"
-                    className="w-full justify-start gap-2"
-                    onClick={() => handleNavClick(item.href)}
+                    initial={{ opacity: 0, x: -20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: index * 0.1 }}
                   >
-                    <Icon className="h-4 w-4" />
-                    {item.label}
-                  </Button>
+                    <Button
+                      variant="ghost"
+                      className="w-full justify-start gap-2 hover:bg-primary/10 hover:text-primary transition-all rounded-lg group flex items-center"
+                      onClick={() => handleNavClick(item.href)}
+                    >
+                      <Icon className="h-4 w-4 group-hover:scale-110 transition-transform flex-shrink-0" />
+                      <span>{item.label}</span>
+                    </Button>
+                  </motion.div>
                 )
               })}
             </div>

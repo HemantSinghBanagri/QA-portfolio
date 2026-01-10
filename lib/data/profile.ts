@@ -33,7 +33,7 @@ export const profile: Profile = {
   summary: "Dedicated QA Engineer with 2.5 years of experience in ensuring software quality across Web3, FinTech, and Admin Panel applications. Expertise in manual testing, API testing, test automation using Java & Selenium, and performance testing with JMeter. Proven track record in Agile environments, collaborating with cross-functional teams to deliver high-quality software products.",
   email: "sharmila.s@example.com",
   phone: "+91 98765 43210",
-  linkedin: "linkedin.com/in/sharmila-s-qa",
+  linkedin: "www.linkedin.com/in/sharmila-simons-5865b8247/",
   location: "India",
   available: true
 };
