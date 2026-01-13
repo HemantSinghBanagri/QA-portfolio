@@ -5,6 +5,7 @@ import { profile } from "@/lib/data/profile"
 import { Mail, Phone, Linkedin } from "lucide-react"
 import Link from "next/link"
 import { AnimatedBackground } from "@/components/AnimatedBackground"
+import { KeyboardKeys } from "@/components/KeyboardKeys"
 
 export function Footer() {
   const currentYear = new Date().getFullYear()
@@ -143,7 +144,7 @@ export function Footer() {
           </motion.div>
         </div>
 
-        {/* Copyright Section */}
+        {/* Copyright Section with Keyboard */}
         <motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -152,7 +153,11 @@ export function Footer() {
           className="border-t border-slate-200/60 dark:border-slate-800/60 pt-8 relative"
         >
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-px bg-gradient-to-r from-transparent via-primary/50 to-transparent" />
-          <p className="text-xs text-slate-500 dark:text-slate-500 text-center font-medium">
+          
+          {/* Keyboard Keys */}
+          <KeyboardKeys />
+          
+          <p className="text-xs text-slate-500 dark:text-slate-500 text-center font-medium mt-6">
             © {currentYear} <span className="text-slate-700 dark:text-slate-300 font-semibold">{profile.name}</span>. All rights reserved.
           </p>
         </motion.div>
