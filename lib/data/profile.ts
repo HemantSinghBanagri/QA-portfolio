@@ -29,8 +29,8 @@ export interface Education {
 
 export const profile: Profile = {
   name: "Sharmila S",
-  title: "Quality Assurance Engineer",
-  summary: "Dedicated QA Engineer with 2.5 years of experience in ensuring software quality across Web3, FinTech, and Admin Panel applications. Expertise in manual testing, API testing, test automation using Java & Selenium, and performance testing with JMeter. Proven track record in Agile environments, collaborating with cross-functional teams to deliver high-quality software products.",
+  title: "Quality Analyst Engineer",
+  summary: "Detail-oriented QA Engineer with 2.7+ years of experience in manual testing across web, mobile, and API applications. Strong expertise in test case design, execution, defect tracking, and UAT. Hands-on experience with API testing using Postman and basic web automation using Selenium (Java). Experienced in Agile environments, cross-browser testing, and performance testing with JMeter. Comfortable working with cross-functional teams and delivering quality releases.",
   email: "sharmila.s@example.com",
   phone: "+91 98765 43210",
   linkedin: "www.linkedin.com/in/sharmila-simons-5865b8247/",
@@ -79,7 +79,7 @@ export const education: Education[] = [
     id: "1",
     degree: "Bachelor of Computer Applications (BCA)",
     institution: "Punjabi University",
-    year: "2022",
+    year: "2023",
     description: "Specialized in Software Development and Quality Assurance"
   }
 ];

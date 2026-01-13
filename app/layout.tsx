@@ -6,8 +6,8 @@ import { Providers } from "./providers";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Sharmila S - Quality Assurance Engineer Portfolio",
-  description: "QA Engineer portfolio showcasing 2.5 years of experience in Web3, FinTech, and Admin Panel testing",
+  title: "Sharmila S - Quality Analyst Engineer Portfolio",
+  description: "QA Engineer portfolio showcasing 2.7 years of experience in Web3, FinTech, and Admin Panel testing",
   keywords: ["QA Engineer", "Quality Assurance", "Software Testing", "Test Automation", "Selenium", "JMeter"],
 };
 

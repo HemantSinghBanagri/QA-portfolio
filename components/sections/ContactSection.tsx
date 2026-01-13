@@ -199,6 +199,7 @@ export function ContactSection() {
               <motion.div
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
+                className="flex justify-center"
               >
                 <Button size="lg" className="w-full sm:w-auto glow-effect-hover shadow-lg group/btn flex items-center justify-center gap-2" asChild>
                   <a href={`mailto:${profile.email}?subject=QA Opportunity Inquiry`} className="relative overflow-hidden flex items-center gap-2">

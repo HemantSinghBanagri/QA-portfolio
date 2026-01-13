@@ -1,6 +1,6 @@
 # QA Portfolio - Sharmila S
 
-A modern, production-ready Quality Assurance Engineer portfolio built with Next.js 14, TypeScript, and Tailwind CSS. This portfolio showcases 2.5 years of QA experience across Web3, FinTech, Wallet, and Admin Panel domains.
+A modern, production-ready Quality Analyst Engineer portfolio built with Next.js 14, TypeScript, and Tailwind CSS. This portfolio showcases 2.7 years of QA experience across Web3, FinTech, Wallet, and Admin Panel domains.
 
 ## 🚀 Features
 
@@ -170,7 +170,7 @@ This portfolio is optimized for performance:
 ## 🔍 SEO
 
 Metadata is configured in `app/layout.tsx`:
-- Title: "Sharmila S - Quality Assurance Engineer Portfolio"
+- Title: "Sharmila S - Quality Analyst Engineer Portfolio"
 - Description: Comprehensive QA portfolio description
 - Keywords: QA Engineer, Software Testing, etc.
 
@@ -181,7 +181,7 @@ This project is open source and available for personal and commercial use.
 ## 👤 Author
 
 **Sharmila S**
-- QA Engineer with 2.5 years of experience
+- QA Engineer with 2.7 years of experience
 - Email: sharmila.s@example.com
 - LinkedIn: linkedin.com/in/sharmila-s-qa
 

@@ -1,12 +1,37 @@
 "use client"
 
+import { useState } from "react"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
-import { ArrowDown, Download, Eye, Sparkles } from "lucide-react"
+import { ArrowDown, Download, Eye, Sparkles, Loader2 } from "lucide-react"
 import { profile } from "@/lib/data/profile"
 import Link from "next/link"
 
 export function HeroSection() {
+  const [isDownloading, setIsDownloading] = useState(false)
+
+  const handleDownloadResume = async () => {
+    setIsDownloading(true)
+    try {
+      const response = await fetch('/api/resume')
+      const blob = await response.blob()
+      const url = window.URL.createObjectURL(blob)
+      const link = document.createElement('a')
+      link.href = url
+      link.download = "Sharmila's_Resume.pdf"
+      document.body.appendChild(link)
+      link.click()
+      document.body.removeChild(link)
+      window.URL.revokeObjectURL(url)
+    } catch (error) {
+      console.error('Error downloading resume:', error)
+    } finally {
+      // Add a small delay to ensure download starts
+      setTimeout(() => {
+        setIsDownloading(false)
+      }, 1000)
+    }
+  }
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center px-4 py-20 particle-bg overflow-hidden">
       {/* Animated gradient background */}
@@ -116,12 +141,20 @@ export function HeroSection() {
               size="lg" 
               variant="outline" 
               className="group relative overflow-hidden border-2 hover:border-primary/50 hover:bg-primary/5 transition-all duration-300 shadow-md hover:shadow-lg flex items-center justify-center gap-2" 
-              asChild
+              onClick={handleDownloadResume}
+              disabled={isDownloading}
             >
-              <a href="/resume.pdf" download className="relative z-10 flex items-center gap-2">
-                <Download className="h-5 w-5 flex-shrink-0 group-hover:animate-bounce transition-transform" />
-                <span>Download Resume</span>
-              </a>
+              {isDownloading ? (
+                <>
+                  <Loader2 className="h-5 w-5 flex-shrink-0 animate-spin" />
+                  <span>Downloading...</span>
+                </>
+              ) : (
+                <>
+                  <Download className="h-5 w-5 flex-shrink-0 group-hover:animate-bounce transition-transform" />
+                  <span>Download Resume</span>
+                </>
+              )}
             </Button>
           </motion.div>
         </motion.div>

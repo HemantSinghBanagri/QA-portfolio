@@ -128,6 +128,100 @@ export const projects: Project[] = [
     tools: ["Selenium", "Postman", "Appium", "JIRA", "LambdaTest"],
     description: "Digital wallet application with secure transaction processing and multi-platform support.",
     duration: "Aug 2023 - Present"
+  },
+  {
+    id: "testnet-website",
+    name: "TESTNET WEBSITE",
+    domain: "Web3",
+    role: "QA Engineer",
+    responsibilities: [
+      "Conducted end-to-end testing of the Kalp Testnet platform demonstrating blockchain immutability",
+      "Verified cross-chain compatibility and regulatory features",
+      "Tested wallet quests and GINI token rewards functionality",
+      "Collaborated with developers on new feature testing and validation",
+      "Performed comprehensive testing of blockchain transaction flows"
+    ],
+    testTypes: [
+      "End-to-End Testing",
+      "Functional Testing",
+      "Blockchain Testing",
+      "Integration Testing",
+      "Security Testing",
+      "Compatibility Testing"
+    ],
+    tools: ["Postman", "JIRA", "Manual Testing", "Selenium", "Java"],
+    description: "Comprehensive testing of the Kalp Testnet platform demonstrating blockchain immutability, cross-chain compatibility, and regulatory features including wallet quests and GINI token rewards.",
+    duration: "2023 - Present"
+  },
+  {
+    id: "kalp-studio-academy",
+    name: "KALP STUDIO ACADEMY",
+    domain: "Admin Panel",
+    role: "QA Engineer",
+    responsibilities: [
+      "Tested career-launching program platform features",
+      "Validated expert training module functionalities",
+      "Tested hands-on project management and tracking features",
+      "Verified internship and job placement workflow processes",
+      "Conducted user acceptance testing for student and admin portals"
+    ],
+    testTypes: [
+      "Functional Testing",
+      "User Acceptance Testing",
+      "Workflow Testing",
+      "Regression Testing",
+      "Integration Testing"
+    ],
+    tools: ["Manual Testing", "Postman", "JIRA", "Selenium"],
+    description: "A career-launching program offering expert training, hands-on projects, internships, and job placements in emerging technologies.",
+    duration: "2023 - Present"
+  },
+  {
+    id: "nft-creator",
+    name: "NFT CREATOR",
+    domain: "Web3",
+    role: "QA Engineer",
+    responsibilities: [
+      "Tested NFT creation and minting functionalities",
+      "Validated digital artwork upload and verification processes",
+      "Tested blockchain asset verification and ownership tracking",
+      "Performed end-to-end testing of NFT minting workflow",
+      "Verified blockchain transaction integrity for NFT creation"
+    ],
+    testTypes: [
+      "Functional Testing",
+      "Blockchain Testing",
+      "End-to-End Testing",
+      "Integration Testing",
+      "Security Testing"
+    ],
+    tools: ["Postman", "JIRA", "Manual Testing", "Selenium", "Java"],
+    description: "Create and mint unique NFTs effortlessly — turning digital artwork into verified blockchain assets with a few clicks!",
+    duration: "2023 - Present"
+  },
+  {
+    id: "token-t",
+    name: "Token T",
+    domain: "Web3",
+    role: "QA Engineer",
+    responsibilities: [
+      "Tested token creation and launch functionalities on Polygon blockchain",
+      "Validated instant token creation and trading features",
+      "Tested meme coin creation and trading workflows",
+      "Performed blockchain transaction testing for token operations",
+      "Conducted security testing for token creation and trading processes"
+    ],
+    testTypes: [
+      "Functional Testing",
+      "Blockchain Testing",
+      "Integration Testing",
+      "Security Testing",
+      "End-to-End Testing",
+      "Performance Testing"
+    ],
+    tools: ["Postman", "JIRA", "Manual Testing", "Selenium", "Java"],
+    description: "Token.T is a platform on the Polygon blockchain where anyone can instantly create, launch, and trade their own tokens (usually meme coins).",
+    duration: "2023 - Present"
   }
 ];
 

@@ -17,7 +17,7 @@ export const skills: Skill[] = [
   { id: "api-1", category: "API Testing", name: "REST API Testing", proficiency: 92 },
   { id: "api-2", category: "API Testing", name: "Postman", proficiency: 90 },
   { id: "api-3", category: "API Testing", name: "API Documentation", proficiency: 85 },
-  { id: "api-4", category: "API Testing", name: "Swagger/OpenAPI", proficiency: 88 },
+  { id: "api-4", category: "API Testing", name: "OpenAPI", proficiency: 88 },
   
   // Automation
   { id: "auto-1", category: "Automation", name: "Java", proficiency: 85 },
@@ -36,8 +36,8 @@ export const skills: Skill[] = [
   { id: "tool-3", category: "Tools", name: "LambdaTest", proficiency: 85 },
   { id: "tool-4", category: "Tools", name: "Strapi CMS", proficiency: 80 },
   { id: "tool-5", category: "Tools", name: "Eclipse IDE", proficiency: 88 },
-  { id: "tool-6", category: "Tools", name: "Git/GitHub", proficiency: 85 },
-  { id: "tool-7", category: "Tools", name: "MySQL", proficiency: 80 },
+  { id: "tool-6", category: "Tools", name: "GitHub", proficiency: 85 },
+  // { id: "tool-7", category: "Tools", name: "MySQL", proficiency: 80 },
 ];
 
 export const skillCategories = ["Manual Testing", "API Testing", "Automation", "Performance Testing", "Tools"];
