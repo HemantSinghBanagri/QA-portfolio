@@ -4,6 +4,7 @@ import { motion } from "framer-motion"
 import { profile } from "@/lib/data/profile"
 import { Mail, Phone, Linkedin } from "lucide-react"
 import Link from "next/link"
+import { AnimatedBackground } from "@/components/AnimatedBackground"
 
 export function Footer() {
   const currentYear = new Date().getFullYear()
@@ -19,10 +20,13 @@ export function Footer() {
   return (
     <footer className="relative bg-gradient-to-b from-slate-50 via-slate-100/50 to-slate-50 dark:from-slate-950 dark:via-slate-900/50 dark:to-slate-950 border-t border-slate-200/80 dark:border-slate-800/80 py-16 px-4 sm:px-6 lg:px-8 overflow-hidden">
       {/* Decorative background elements */}
-      <div className="absolute inset-0 opacity-30 pointer-events-none">
+      <div className="absolute inset-0 opacity-20 pointer-events-none">
         <div className="absolute top-0 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
         <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-purple-500/5 rounded-full blur-3xl" />
       </div>
+      
+      {/* Interactive animated background */}
+      <AnimatedBackground />
       
       <div className="relative max-w-7xl mx-auto z-10">
         {/* Main Footer Content */}
